@@ -39,6 +39,7 @@ type Lesson = {
 type View = "home" | "list" | "detail" | "lesson";
 
 // ================== MOCK DATA ==================
+// ================== MOCK DATA ==================
 const MOCK_CAFETERIAS: Cafeteria[] = [
   {
     id: 1,
@@ -87,6 +88,54 @@ const MOCK_CAFETERIAS: Cafeteria[] = [
     rating: 4.7,
     image: "🫖",
     favorites: 276,
+  },
+  {
+    id: 5,
+    name: "Famosa",
+    city: "Pereira",
+    nivel: "Especialidad",
+    sellsTazaMaestra: true,
+    description: "Café de autor con identidad pereirana",
+    recommendedCoffee: "Castillo Lavado - balanceado y aromático",
+    rating: 4.6,
+    image: "☕",
+    favorites: 198,
+  },
+  {
+    id: 6,
+    name: "2 Cosechas",
+    city: "Pereira",
+    nivel: "Especialidad",
+    sellsTazaMaestra: true,
+    description: "Del caficultor a la taza, con trazabilidad total",
+    recommendedCoffee: "Blend de la casa - notas dulces",
+    rating: 4.8,
+    image: "🌱",
+    favorites: 254,
+  },
+  {
+    id: 7,
+    name: "Barista",
+    city: "Pereira",
+    nivel: "Básico",
+    sellsTazaMaestra: false,
+    description: "Buen café para todos los días",
+    recommendedCoffee: "Capuccino Clásico",
+    rating: 4.4,
+    image: "☕",
+    favorites: 167,
+  },
+  {
+    id: 8,
+    name: "La Tartaleta",
+    city: "Balboa",
+    nivel: "Básico",
+    sellsTazaMaestra: false,
+    description: "Café y repostería artesanal",
+    recommendedCoffee: "Latte Vainilla",
+    rating: 4.5,
+    image: "🥧",
+    favorites: 142,
   },
 ];
 
